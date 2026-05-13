@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# SQLite dump exceeds GitHub's 100 MB limit; keep locally or use release/LFS
+data/inventory.db
